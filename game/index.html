@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Twin Dioramas — Spot the Difference</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='7' width='17' height='17' rx='4' fill='%232e8f86'/%3E%3Crect x='13' y='7' width='17' height='17' rx='4' fill='%23e8573f'/%3E%3C/svg%3E">
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: #17122e;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  }
+  canvas {
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+    cursor: none;
+    touch-action: manipulation;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="The Twin Dioramas spot the difference game"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
